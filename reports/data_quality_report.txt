@@ -1,0 +1,66 @@
+Rows before cleaning: 1000
+Rows after cleaning: 1000
+Duplicates removed: 0
+
+DATA QUALITY REPORT
+========================================
+Row count: 1000
+Column count: 27
+
+Missing values by column:
+  - camis: 0
+  - dba: 0
+  - boro: 0
+  - building: 45
+  - street: 0
+  - zipcode: 130
+  - phone: 5
+  - cuisine_description: 702
+  - inspection_date: 0
+  - action: 702
+  - violation_code: 760
+  - violation_description: 760
+  - critical_flag: 0
+  - score: 733
+  - grade: 855
+  - grade_date: 865
+  - record_date: 0
+  - inspection_type: 702
+  - latitude: 86
+  - longitude: 86
+  - community_board: 215
+  - council_district: 215
+  - census_tract: 215
+  - bin: 217
+  - bbl: 86
+  - nta: 215
+  - location: 215
+
+Column types:
+  - camis: int64
+  - dba: object
+  - boro: object
+  - building: object
+  - street: object
+  - zipcode: float64
+  - phone: object
+  - cuisine_description: object
+  - inspection_date: object
+  - action: object
+  - violation_code: object
+  - violation_description: object
+  - critical_flag: object
+  - score: float64
+  - grade: object
+  - grade_date: object
+  - record_date: object
+  - inspection_type: object
+  - latitude: float64
+  - longitude: float64
+  - community_board: float64
+  - council_district: float64
+  - census_tract: float64
+  - bin: float64
+  - bbl: float64
+  - nta: object
+  - location: object

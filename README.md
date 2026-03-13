@@ -155,16 +155,16 @@ python src/run_pipeline.py
 
 This pipeline will:
 
-1. Load the raw dataset  
-2. Clean and normalize the data  
-3. Remove duplicate rows  
-4. Convert column data types  
-5. Generate a data quality report  
-6. Export the cleaned dataset  
+1) Load the raw dataset  
+2) Clean and normalize the data  
+3) Remove duplicate rows  
+4) Convert column data types  
+5) Generate a data quality report  
+6) Export the cleaned dataset  
 
 ---
 
-# Output
+## Output
 
 After running the pipeline, the following files will be generated:
 

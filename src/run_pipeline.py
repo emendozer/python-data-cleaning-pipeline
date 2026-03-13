@@ -3,7 +3,12 @@ from pathlib import Path
 from load_data import load_csv
 from clean_data import clean_dataframe
 from validate_data import generate_quality_report
+import logging
 
+logging.basicConfig(
+    level=logging.INFO,
+    format="%(asctime)s - %(levelname)s - %(message)s"
+)
 
 def main() -> None:
     raw_file = "data/raw/food_inspections_raw.csv"
@@ -32,9 +37,9 @@ def main() -> None:
     with open(report_file, "w", encoding="utf-8") as file:
         file.write(report)
 
-    print("Pipeline completed successfully.")
-    print(f"Cleaned file written to: {output_file}")
-    print(f"Quality report written to: {report_file}")
+    logging.info("Pipeline completed successfully.")
+    logging.info(f"Cleaned file written to: {output_file}")
+    logging.info(f"Quality report written to: {report_file}")
 
 
 if __name__ == "__main__":

@@ -17,7 +17,6 @@ A small Python project that downloads raw public data, cleans it, validates it, 
 
 ## Project Structure
 
-
 ```
 python-data-cleaning-pipeline/
 ├── data/

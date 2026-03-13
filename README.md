@@ -29,31 +29,6 @@ Where:
 
 ---
 
-# Pipeline Workflow
-
-```
-Public Dataset / API
-        ↓
-fetch_data.py
-(download raw dataset)
-        ↓
-load_data.py
-(load dataset into pandas DataFrame)
-        ↓
-clean_data.py
-(clean and normalize data)
-        ↓
-validate_data.py
-(generate data quality report)
-        ↓
-run_pipeline.py
-(export cleaned dataset)
-        ↓
-cleaned_data.csv + quality_report.txt
-```
-
----
-
 ## Pipeline Workflow
 
 ```

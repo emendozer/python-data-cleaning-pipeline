@@ -32,7 +32,7 @@ Where:
 ## Pipeline Workflow
 
 ```
-Public Dataset / API
+Public Dataset / API (easy change for local file)
         ↓
 fetch_data.py
 (download raw data)
@@ -85,7 +85,7 @@ python-data-cleaning-pipeline/
 
 # Setup
 
-## 1 Clone the Repository
+## 1. Clone the Repository
 
 ```
 git clone https://github.com/YOURUSERNAME/python-data-cleaning-pipeline.git
@@ -94,7 +94,7 @@ cd python-data-cleaning-pipeline
 
 ---
 
-## 2 Create a Virtual Environment
+## 2. Create a Virtual Environment
 
 ### Mac / Linux
 
@@ -112,7 +112,7 @@ python -m venv .venv
 
 ---
 
-## 3 Install Dependencies
+## 3. Install Dependencies
 
 ```
 pip install -r requirements.txt
@@ -155,12 +155,12 @@ python src/run_pipeline.py
 
 This pipeline will:
 
-1) Load the raw dataset  
-2) Clean and normalize the data  
-3) Remove duplicate rows  
-4) Convert column data types  
-5) Generate a data quality report  
-6) Export the cleaned dataset  
+1. Load the raw dataset  
+2. Clean and normalize the data  
+3. Remove duplicate rows  
+4. Convert column data types  
+5. Generate a data quality report  
+6. Export the cleaned dataset  
 
 ---
 
